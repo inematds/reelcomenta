@@ -457,6 +457,8 @@ def cmd_avatar(pasta):
     vid_f = av / "video_id.txt"
     if not vid_f.exists():
         titulo = f"RC-{r['_dir'].name}"
+        if (av / "titulo.txt").exists():  # reenvio depois de mudar a fala: título novo, senão o estúdio continua do rascunho velho
+            titulo = (av / "titulo.txt").read_text().strip()
         env = dict(os.environ, DISPLAY=CFG["display"])
         with open(av / "studio.log", "w") as lg:
             subprocess.run(["node", "heygen-studio.mjs", "--titulo", titulo, "--fala-arquivo", fala, "--perfil", CFG["perfil_heygen"],

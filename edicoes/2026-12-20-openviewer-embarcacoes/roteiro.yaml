@@ -1,0 +1,28 @@
+link: https://www.tiktok.com/@openviewer/video/7721366624720162056
+data: "20/12/2026"
+lento: {de: 0, ate: 31}
+fala: |
+  Olha isso. A câmera está contando navio no mar e dizendo o tipo de cada um. Chega a catorze navios na tela de uma vez, separados por tipo, como contêiner e granel. E por que importa? Mais de oitenta por cento do comércio do mundo viaja de navio. Navio grande já avisa onde está por rádio. A câmera mostra o que passa na frente dela, avisando ou não. Agora repara: reconhecer o tipo do navio pede inteligência artificial. Avisar que algo se mexeu na imagem, muitas vezes não. E a tua câmera, só grava ou te avisa de alguma coisa? No inema ponto club tem curso grátis, direto na internet.
+abertura: {linha1: "A CÂMERA", linha2: "CONTA SOZINHA", cor: ambar}
+painel_inicial: {titulo: "OLHO DE IA", texto: "o que tem\nde verdade\nneste vídeo"}
+manchete_numeros: {linha1: "NAVIO POR", linha2: "NAVIO", cor: ambar}
+cartoes:
+  - {ancora: catorze, numero: "{} NAVIOS", conta: 14, rotulo: "na tela de uma vez,\nseparados por tipo", fonte: "contagem mostrada no vídeo original", cor: ambar}
+  - {ancora: oitenta, numero: "+{}%", conta: 80, rotulo: "do comércio mundial\nvai pelo mar", fonte: "UNCTAD · Review of Maritime Transport", cor: vermelho}
+  - {ancora: radio, numero: "AIS", rotulo: "rádio obrigatório nos\nnavios grandes em\nviagem internacional", fonte: "IMO · SOLAS, capítulo V", cor: ambar}
+pergunta:
+  ancora: agora
+  linha1: "E A SUA"
+  linha2: "CÂMERA?"
+  riscado: "SÓ GRAVAR"
+  virada: avisa
+  depois: ["OU TE", "AVISAR"]
+cta:
+  ancora: inema
+  linha1: "GRÁTIS"
+  linha2: "NA INTERNET"
+  painel: "INEMA.CLUB"
+  texto: "cursos de IA\n100% gratuitos\ndo zero ao avançado"
+final: ["INEMA.CLUB", "cursos gratuitos de IA", "direto na internet"]
+legenda_envio: "A câmera conta navio sozinha. E a sua, só grava? Vídeo original: OpenViewer (@openviewer)."
+# fontes: UNCTAD Review of Maritime Transport (mais de 80% do volume do comércio por mar); IMO SOLAS V/19.2.4 (AIS: navios >= 300 GT em viagem internacional); contagem lida no próprio vídeo (IN VIEW 14).

@@ -15,3 +15,4 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 ## Lessons
 
 - O enquadramento do TEMPLATE-AVATAR16 muda de um vídeo para outro (alerta-sul 900:1020:510:0, robô 954:1080:653:0): o recorte do rosto é automático (OpenCV); se a conferência mostrar a cabeça cortada, fixe `recorte_avatar: "w:h:x:y"` no roteiro. (09/10/2026)
+- Mudou a fala e vai reenviar o avatar: grave avatar/titulo.txt com título novo (o estúdio continua do rascunho de mesmo título e dá timeout). (20/12/2026)

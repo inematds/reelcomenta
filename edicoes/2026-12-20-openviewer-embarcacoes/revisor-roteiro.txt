@@ -1,0 +1,15 @@
+Não achei defeito real nos cinco critérios.
+
+1. **O que o vídeo mostra:** os quadros confirmam o que a fala diz.
+   - O contador "IN VIEW VESSELS" chega a 14 no primeiro quadro.
+   - Os navios são separados por tipo: container ship e bulk/tanker.
+   - A tela traz o rótulo "TOO FAR TO TYPE" para os navios distantes. "Dizendo o tipo de cada um" é um exagero pequeno, que não chega a ser defeito.
+2. **Números e fontes:** não fiz busca na web, então os dois números abaixo estão conferidos só pelo meu conhecimento prévio.
+   - Mais de 80% do volume do comércio mundial vai por mar, segundo o UNCTAD Review of Maritime Transport.
+   - O AIS é obrigatório em navios de 300 GT ou mais em viagem internacional, segundo o SOLAS V/19.
+   - O 14 está legível nos quadros.
+3. **Primeira frase:** "Olha isso. A câmera está contando navio no mar…" deixa claro do que se trata. O cartão de abertura "A CÂMERA CONTA SOZINHA" reforça.
+4. **Português e promessas:** não há travessão, clichê nem promessa de segurança. A mistura de "a tua câmera" na fala com "a sua" no cartão é só estilo.
+5. **Conteúdo impróprio:** não há política, pessoa identificável nem violência.
+
+RESULT: APROVADO

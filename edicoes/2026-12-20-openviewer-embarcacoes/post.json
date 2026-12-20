@@ -1,0 +1,13 @@
+{
+ "titulo": "A câmera que conta navios sozinha",
+ "descricao": "Uma câmera detecta e separa navios por tipo. Comento o que pede inteligência artificial e o que nem sempre pede. Fontes: UNCTAD, Review of Maritime Transport (mais de 80% do volume do comércio mundial vai por mar); IMO, SOLAS capítulo V (AIS obrigatório em navios a partir de 300 de arqueação bruta em viagem internacional). A contagem de navios vem do próprio vídeo original.",
+ "tags": [
+  "visão computacional",
+  "inteligência artificial",
+  "câmera com IA",
+  "navios",
+  "monitoramento",
+  "INEMA"
+ ],
+ "telegram": "🔹 **O que aparece:** uma câmera conta navios no mar e separa por tipo.\n• Reconhecer o tipo do navio pede IA.\n• Avisar que algo se mexeu na imagem, muitas vezes não.\n\nE a tua câmera, só grava ou te avisa de alguma coisa?"
+}
