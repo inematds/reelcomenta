@@ -2,6 +2,26 @@
  "versao": 1,
  "videos": [
   {
+   "id": "g9c4yDIxoI0",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Câmera segue rachadura na parede e mede a largura (OpenViewer)",
+   "data": "2026-12-26",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "T-1kUmVq8-8",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Câmera segue rachadura na parede e mede a largura (OpenViewer)",
+   "data": "2026-12-26",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "x9cBwA63_mk",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -78,26 +98,6 @@
    "idioma": "pt",
    "titulo": "OpenViewer: câmera de IA dá nota à maturação de cada tomate",
    "data": "2026-12-21",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "Ry6CLz4mcbo",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "A câmera que conta navios sozinha",
-   "data": "2026-12-20",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "31pO4q9nEQw",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "A câmera que conta navios sozinha",
-   "data": "2026-12-20",
    "canal": "",
    "fonte": "auto"
   }
